@@ -1,0 +1,20 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.value { font-size: 24px; font-weight: 600; color: var(--text); }
+.sub { font-size: 11px; color: var(--faint); margin-top: 2px; }
+
+.easy { color: var(--easy); }
+.medium { color: var(--medium); }
+.hard { color: var(--hard); }
